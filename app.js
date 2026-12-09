@@ -2,8 +2,8 @@
     // 1. ASSETS & SEQUENTIAL 12-UNIT MAP (UNIT 1 -> UNIT 12)
     // =========================================================================
     const ROBOT_IMG = {
-      glitch: "./assets/bipbo-glitch.jpg",
-      happy: "./assets/bipbo-happy.jpg"
+      glitch: "./bipbo-glitch.jpg",
+      happy: "./bipbo-happy.jpg"
     };
 
     const MAP_STATIONS = [
